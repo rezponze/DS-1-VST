@@ -1,0 +1,6 @@
+build/
+libs/JUCE/
+.DS_Store
+
+# Optional local photo skin (not redistributable)
+Resources/pedal.jpg
