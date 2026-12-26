@@ -15,6 +15,23 @@ A distortion plugin that models the circuit of the classic orange DS-1 guitar pe
 
 Drag a knob to turn it and double-click to reset it to 5. The window is resizable.
 
+## Download (macOS)
+
+Get the VST3, AU or standalone app from the [latest release](https://github.com/rezponze/DS-1-VST/releases/latest). They run on Apple Silicon and Intel, and target macOS 11 or later.
+
+1. Unzip the download and move it into place:
+   - **VST3:** `~/Library/Audio/Plug-Ins/VST3/`
+   - **AU:** `~/Library/Audio/Plug-Ins/Components/`
+   - **Standalone:** `/Applications/`
+2. The builds aren't notarized by Apple, so macOS may block them. If you trust the download, clear the quarantine flag for the format you installed:
+
+   ```bash
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Tangerine DS.vst3"
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Tangerine DS.component"
+   xattr -dr com.apple.quarantine /Applications/"Tangerine DS.app"
+   ```
+3. Rescan plugins in your DAW.
+
 ## Build (macOS)
 
 You need Xcode and CMake 3.22 or later (`brew install cmake`).
@@ -31,7 +48,7 @@ The last JUCE commit this was built with is `70ab2dbca5af5768dea1c1c2de71cff9f74
 
 Only macOS has been built and tested.
 
-## Install
+## Install your build
 
 ```bash
 mkdir -p ~/Library/Audio/Plug-Ins/VST3 ~/Library/Audio/Plug-Ins/Components
